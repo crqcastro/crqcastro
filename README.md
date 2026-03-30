@@ -85,14 +85,10 @@ Spring Boot starter for multi-channel notifications.
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img width="495px" align="left" src="https://github-readme-stats.vercel.app/api?username=crqcastro&count_private=true&show_icons=true&theme=tokyonight" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crcqcastro&layout=compact&theme=tokyonight"/>
-</p>
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=crqcastro&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=crqcastro&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/streak?username=crqcastro&theme=tokyonight)
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=crcqcastro&theme=tokyonight&hide_border=true"/>
-</p>
 
 ---
 
