@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=crcqcastro&label=Profile%20views&color=0e75b6&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=crqcastro&label=Profile%20views&color=0e75b6&style=flat" />
 </p>
 
 ---
@@ -62,11 +62,11 @@ I design and implement systems that:
 
 ## 🏆 Impact
 
-- Designed and implemented event-driven systems using Kafka and RabbitMQ  
-- Built APIs for high-load environments  
-- Improved system reliability and reduced production issues  
-- Worked on complex integrations across multiple services  
-- Optimized database performance and query execution (Oracle, SQL Server, PostgreSQL)  
+- Designed and implemented event-driven architectures using Kafka and RabbitMQ at scale  
+- Built and maintained high-throughput REST APIs under heavy production load  
+- Reduced production incidents through improved observability, alerting and resilience patterns  
+- Led complex integrations across multiple microservices and business domains  
+- Optimized critical queries and improved database performance (Oracle, SQL Server, PostgreSQL)  
 
 ---
 
@@ -75,7 +75,7 @@ I design and implement systems that:
 ### 🔐 Azure Key Vault Reader
 Tool to simplify secure access to secrets without relying on Azure CLI.
 
-### 📡 Kafka Producer Tool
+### 📡 [Kafka Producer Tool](https://github.com/crqcastro/KafkaProducer)
 Tool for producing Kafka messages with support for Protobuf and JSON.
 
 ### 🔔 Notification Starter
@@ -86,9 +86,8 @@ Spring Boot starter for multi-channel notifications.
 ## 📊 GitHub Analytics
 
 ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=crqcastro&show_icons=true&theme=tokyonight)
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=crqcastro&layout=compact&theme=tokyonight)
-![GitHub Stats](https://github-readme-stats-fast.vercel.app/api/streak?username=crqcastro&theme=tokyonight)
-
+![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=crqcastro&layout=compact&theme=tokyonight)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=crqcastro&theme=tokyonight)
 
 ---
 
@@ -96,10 +95,10 @@ Spring Boot starter for multi-channel notifications.
 
 - [LinkedIn](https://www.linkedin.com/in/cesarrqcastro/)
 - [E-mail](mailto:cesarrqc@gmail.com)
-- [dev.io](https://dev.to/crqcastro/)
+- [dev.to](https://dev.to/crqcastro/)
 - [Whatsapp](https://wa.me/5598992007999)
 - [web](https://cesarcastro.com.br)
-- [Badges](https://www.youracclaim.com/users/crqcastro/badges)
+- [Badges](https://www.credly.com/users/crqcastro/badges)
 - Location: Brazil (open to remote opportunities)
 
 ---
