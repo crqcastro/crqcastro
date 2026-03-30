@@ -1,7 +1,7 @@
 # 👨‍💻 Cesar Castro
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=28&center=true&vCenter=true&width=1000&lines=Senior+Backend+Engineer;Java+%7C+Spring+%7C+Kafka;Distributed+Systems+%7C+Event-Driven+Architecture;Building+Scalable+Systems+for+High+Load" />
+  <img src="https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=28&center=true&vCenter=true&width=1000&lines=Backend+Engineer;Java+%7C+Spring+%7C+Kafka;Distributed+Systems+%7C+Event-Driven+Architecture;Building+Scalable+Systems+for+High+Load" />
 </p>
 
 <p align="center">
