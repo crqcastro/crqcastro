@@ -1,4 +1,4 @@
-# 👨‍💻 Cesar Castro
+# Cesar Castro
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=28&center=true&vCenter=true&width=1000&lines=Backend+Engineer;Java+%7C+Spring+%7C+Kafka;Distributed+Systems+%7C+Event-Driven+Architecture;Building+Scalable+Systems+for+High+Load" />
@@ -10,7 +10,7 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
 Senior Backend Engineer with strong experience in **Java + Spring ecosystem**, specialized in building **scalable, resilient and event-driven systems**.
 
@@ -20,11 +20,11 @@ I design and implement systems that:
 - remain stable under heavy load
 - evolve without breaking existing flows
 
-🎯 Focused on **architecture decisions, not just coding**
+Focused on **architecture decisions, not just coding**
 
 ---
 
-## 🧠 How I Think About Systems
+## How I Think About Systems
 
 - Simplicity over unnecessary complexity  
 - Event-driven when it adds real value  
@@ -34,7 +34,7 @@ I design and implement systems that:
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 ### Backend
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -60,7 +60,7 @@ I design and implement systems that:
 
 ---
 
-## 🏆 Impact
+## Impact
 
 - Designed and implemented event-driven architectures using Kafka and RabbitMQ at scale  
 - Built and maintained high-throughput REST APIs under heavy production load  
@@ -70,10 +70,13 @@ I design and implement systems that:
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🔐 [Azure Key Vault Reader](https://github.com/crqcastro/ReadAzureKeyVault)
+### [Azure Key Vault Reader](https://github.com/crqcastro/ReadAzureKeyVault)
 Tool to simplify secure access to secrets without relying on Azure CLI.
+
+### [Markdown ↔ Jira Converter](https://crqcastro.github.io/markdown_to_jira_online/) 
+Two-way converter between Markdown and Jira Wiki Markup
 <!--
 ### 📡 [Kafka Producer Tool](https://github.com/crqcastro/KafkaProducer)
 Tool for producing Kafka messages with support for Protobuf and JSON.
@@ -84,7 +87,7 @@ Spring Boot starter for multi-channel notifications.
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 ![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=crqcastro&show_icons=true&theme=tokyonight)
 ![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=crqcastro&layout=compact&theme=tokyonight)
@@ -92,7 +95,7 @@ Spring Boot starter for multi-channel notifications.
 
 ---
 
-## 📫 Contact
+## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/cesarrqcastro/)
 - [E-mail](mailto:cesarrqc@gmail.com)
@@ -104,12 +107,12 @@ Spring Boot starter for multi-channel notifications.
 
 ---
 
-## ⚡ Philosophy
+## Philosophy
 
 > "Good code solves problems. Great architecture prevents them."
 
 ---
 
 <p align="center">
-  🚀 Building systems that scale without breaking
+  Building systems that scale without breaking
 </p>
