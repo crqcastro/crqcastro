@@ -72,14 +72,15 @@ I design and implement systems that:
 
 ## 🚀 Featured Projects
 
-### 🔐 Azure Key Vault Reader
+### 🔐 [Azure Key Vault Reader](https://github.com/crqcastro/ReadAzureKeyVault)
 Tool to simplify secure access to secrets without relying on Azure CLI.
-
+<!--
 ### 📡 [Kafka Producer Tool](https://github.com/crqcastro/KafkaProducer)
 Tool for producing Kafka messages with support for Protobuf and JSON.
 
 ### 🔔 Notification Starter
 Spring Boot starter for multi-channel notifications.
+-->
 
 ---
 
