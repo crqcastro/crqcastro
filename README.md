@@ -1,48 +1,119 @@
-### Hi there 👋
+# 👨‍💻 Cesar Castro
 
-- 🔭 I’m currently working on Java & PL/SQL
-- 🌱 I’m currently learning REACT and Flutter for fun
-- 👯 I’m looking to collaborate on JAVA & PL/SQL Projects
-<hr/>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=28&center=true&vCenter=true&width=1000&lines=Senior+Backend+Engineer;Java+%7C+Spring+%7C+Kafka;Distributed+Systems+%7C+Event-Driven+Architecture;Building+Scalable+Systems+for+High+Load" />
+</p>
 
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png"></code>
-<code><img height="40" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png"></code>
-<code><img height="40" src="https://github.com/crqcastro/crqcastro/blob/master/Logo/pl_sql_logo.png?raw=true"></code>
-<hr/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=crcqcastro&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
 
-### Courses and Training
+---
 
-<code><img height="120" src="https://github.com/crqcastro/crqcastro/blob/master/Certificados/Alura/Expert_OO.png?raw=true"></code>
-<code><img height="120" src="https://github.com/crqcastro/crqcastro/blob/master/Certificados/Alura/JAVA.png?raw=true"></code>
-<code><img height="120" src="https://github.com/crqcastro/crqcastro/blob/master/Certificados/Alura/PL_SQL.png?raw=true"></code>
-<code><img height="120" src="https://github.com/crqcastro/crqcastro/blob/master/Certificados/Oracle/JavaSE8Programmer.png?raw=true"></code>
-<code><img height="120" src="https://github.com/crqcastro/crqcastro/blob/master/Certificados/Udemy/rabbit.jpg?raw=true"></code>
-<code><img height="120" src="https://github.com/crqcastro/crqcastro/blob/master/Certificados/AWS/129_3_1389357_1646397712_AWS Course Completion Certificate_page-0001.jpg?raw=true"></code>
-<code><img height="120" src="https://github.com/crqcastro/crqcastro/blob/master/Certificados/AWS/155_3_1389357_1646398581_AWS Course Completion Certificate_page-0001.jpg?raw=true"></code>
-<code><img height="120" src="https://github.com/crqcastro/crqcastro/blob/master/Certificados/AWS/2045_3_1389357_1646401136_AWS Course Completion Certificate_page-0001.jpg?raw=true"></code>
-<hr/>
-<a target="_blank" href="https://www.linkedin.com/in/cesarrqcastro/">
-  <img align="left" alt="LinkdeIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-</a>
-<a target="_blank" href="https://api.whatsapp.com/send?phone=5598992007999">
-  <img align="left" alt="Whatsapp" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/whatsapp.svg" />
-</a>
-<a target="_blank" href="https://dev.to/crqcastro/">
-  <img align="left" alt="Devto" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/dev-dot-to.svg" />
-</a>
-<a target="_blank" href="mailto:cesarrqc@gmail.com">
-  <img align="left" alt="Gmail" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />
-</a>
-<a target="_blank" href="https://cesarcastro.com.br">
-  <img align="left" alt="WebSite" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.4.1/icons/internetexplorer.svg" />
-</a>
-<a target="_blank" href="https://www.youracclaim.com/users/crqcastro/badges">
-  <img align="left" alt="WebSite" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.4.1/icons/oracle.svg" />
-</a>
-<code><br/></code>
-<hr/>
-<table border="0">
-  <tr>
-      <td><img width="495px" align="left" src="https://github-readme-stats.vercel.app/api?username=crqcastro&count_private=true&show_icons=true&theme=dracula" /></td>
-  </tr>   
-</table>
+## 🚀 About Me
+
+Senior Backend Engineer with strong experience in **Java + Spring ecosystem**, specialized in building **scalable, resilient and event-driven systems**.
+
+I design and implement systems that:
+- handle high throughput and large data volumes
+- integrate multiple business domains
+- remain stable under heavy load
+- evolve without breaking existing flows
+
+🎯 Focused on **architecture decisions, not just coding**
+
+---
+
+## 🧠 How I Think About Systems
+
+- Simplicity over unnecessary complexity  
+- Event-driven when it adds real value  
+- High cohesion, low coupling  
+- Observability by design (logs, metrics, tracing)  
+- Failures are expected — resilience is engineered  
+
+---
+
+## 🧰 Tech Stack
+
+### Backend
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+
+### Event-Driven & Integration
+![Kafka](https://img.shields.io/badge/Kafka-000000?style=for-the-badge&logo=apachekafka&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![Apache Camel](https://img.shields.io/badge/Apache_Camel-F9322C?style=for-the-badge&logo=apachecamel&logoColor=white)
+
+### Databases
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### Cloud & DevOps
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+---
+
+## 🏆 Impact
+
+- Designed and implemented event-driven systems using Kafka and RabbitMQ  
+- Built APIs for high-load environments  
+- Improved system reliability and reduced production issues  
+- Worked on complex integrations across multiple services  
+- Optimized database performance and query execution (Oracle, SQL Server, PostgreSQL)  
+
+---
+
+## 🚀 Featured Projects
+
+### 🔐 Azure Key Vault Reader
+Tool to simplify secure access to secrets without relying on Azure CLI.
+
+### 📡 Kafka Producer Tool
+Tool for producing Kafka messages with support for Protobuf and JSON.
+
+### 🔔 Notification Starter
+Spring Boot starter for multi-channel notifications.
+
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="495px" align="left" src="https://github-readme-stats.vercel.app/api?username=crqcastro&count_private=true&show_icons=true&theme=tokyonight" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=crcqcastro&layout=compact&theme=tokyonight"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=crcqcastro&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 📫 Contact
+
+- [LinkedIn](https://www.linkedin.com/in/cesarrqcastro/)
+- [E-mail](mailto:cesarrqc@gmail.com)
+- [dev.io](https://dev.to/crqcastro/)
+- [Whatsapp](https://wa.me/5598992007999)
+- [web](https://cesarcastro.com.br)
+- [Badges](https://www.youracclaim.com/users/crqcastro/badges)
+- Location: Brazil (open to remote opportunities)
+
+---
+
+## ⚡ Philosophy
+
+> "Good code solves problems. Great architecture prevents them."
+
+---
+
+<p align="center">
+  🚀 Building systems that scale without breaking
+</p>
